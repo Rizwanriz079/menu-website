@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 600" width="400" height="600">
+  <defs>
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#f8fafc"/>
+      <stop offset="100%" style="stop-color:#e2e8f0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="400" height="600" fill="url(#bgGradient)"/>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="400" height="80" fill="#2563eb"/>
+  <text x="200" y="50" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="white" text-anchor="middle">DEMO MENU</text>
+
+  <!-- Restaurant Name -->
+  <text x="200" y="120" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#1f2937" text-anchor="middle">Sample Restaurant</text>
+
+  <!-- Divider -->
+  <line x1="50" y1="140" x2="350" y2="140" stroke="#cbd5e1" stroke-width="2"/>
+
+  <!-- Appetizers Section -->
+  <text x="30" y="175" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2563eb">APPETIZERS</text>
+
+  <text x="30" y="205" font-family="Arial, sans-serif" font-size="14" fill="#374151">Spring Rolls</text>
+  <text x="370" y="205" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$8.99</text>
+
+  <text x="30" y="230" font-family="Arial, sans-serif" font-size="14" fill="#374151">Soup of the Day</text>
+  <text x="370" y="230" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$6.99</text>
+
+  <text x="30" y="255" font-family="Arial, sans-serif" font-size="14" fill="#374151">Garden Salad</text>
+  <text x="370" y="255" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$7.99</text>
+
+  <!-- Main Course Section -->
+  <text x="30" y="300" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2563eb">MAIN COURSE</text>
+
+  <text x="30" y="330" font-family="Arial, sans-serif" font-size="14" fill="#374151">Grilled Salmon</text>
+  <text x="370" y="330" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$24.99</text>
+
+  <text x="30" y="355" font-family="Arial, sans-serif" font-size="14" fill="#374151">Chicken Parmesan</text>
+  <text x="370" y="355" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$18.99</text>
+
+  <text x="30" y="380" font-family="Arial, sans-serif" font-size="14" fill="#374151">Pasta Primavera</text>
+  <text x="370" y="380" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$15.99</text>
+
+  <text x="30" y="405" font-family="Arial, sans-serif" font-size="14" fill="#374151">Beef Steak</text>
+  <text x="370" y="405" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$28.99</text>
+
+  <!-- Beverages Section -->
+  <text x="30" y="450" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="#2563eb">BEVERAGES</text>
+
+  <text x="30" y="480" font-family="Arial, sans-serif" font-size="14" fill="#374151">Fresh Juice</text>
+  <text x="370" y="480" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$4.99</text>
+
+  <text x="30" y="505" font-family="Arial, sans-serif" font-size="14" fill="#374151">Coffee / Tea</text>
+  <text x="370" y="505" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$3.99</text>
+
+  <text x="30" y="530" font-family="Arial, sans-serif" font-size="14" fill="#374151">Soft Drinks</text>
+  <text x="370" y="530" font-family="Arial, sans-serif" font-size="14" fill="#374151" text-anchor="end">$2.99</text>
+
+  <!-- Footer -->
+  <rect x="0" y="560" width="400" height="40" fill="#2563eb"/>
+  <text x="200" y="585" font-family="Arial, sans-serif" font-size="12" fill="white" text-anchor="middle">Thank you for visiting!</text>
+</svg>
